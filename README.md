@@ -1,4 +1,4 @@
-# grupo15-pie2: 
+# grupo15-pie2: Sonda Starlink
 -  Erik Seguro Pérez
 - Javier Suarez Rodríguez
 - Ruben Vidaurreta Oca
